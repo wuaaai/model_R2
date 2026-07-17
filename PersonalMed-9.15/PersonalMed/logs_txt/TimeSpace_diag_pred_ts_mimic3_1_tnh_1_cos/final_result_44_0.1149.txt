@@ -1,0 +1,23 @@
+model_path:./logs/TimeSpace_diag_pred_ts_mimic3_1_tnh_1_cos/best_model_44_0.1149.ckpt
+F1:	0.4070 $\pm$ 0.0010 & 
+Jaccard:	0.2555 $\pm$ 0.0008 & 
+ROC-AUC:	0.9226 $\pm$ 0.0004 & 
+PR-AUC:	0.5073 $\pm$ 0.0016 & 
+code-10:	0.2904 $\pm$ 0.0007 & 
+code-20:	0.3297 $\pm$ 0.0009 & 
+code-30:	0.3577 $\pm$ 0.0012 & 
+code-40:	0.3876 $\pm$ 0.0014 & 
+code-50:	0.4252 $\pm$ 0.0014 & 
+code-60:	0.4568 $\pm$ 0.0015 & 
+code-70:	0.4947 $\pm$ 0.0013 & 
+code-80:	0.5007 $\pm$ 0.0014 & 
+visit-10:	0.4069 $\pm$ 0.0009 & 
+visit-20:	0.3456 $\pm$ 0.0010 & 
+visit-30:	0.3683 $\pm$ 0.0014 & 
+visit-40:	0.3970 $\pm$ 0.0015 & 
+visit-50:	0.4347 $\pm$ 0.0018 & 
+visit-60:	0.4654 $\pm$ 0.0017 & 
+visit-70:	0.5023 $\pm$ 0.0017 & 
+visit-80:	0.5070 $\pm$ 0.0017 & 
+sensitivity:	0.2943 $\pm$ 0.0011 & 
+specificity:	0.9933 $\pm$ 0.0001 & 

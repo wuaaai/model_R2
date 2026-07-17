@@ -1,0 +1,5 @@
+model,total_params,params_M,model_size_MB
+Multi_DT (MoE),2214673,2.21,8.5
+Multi_DT (w/o MoE),1489303,1.49,5.69
+PersonalMed,2839528086,2839.53,10832.05
+TimeSpace,5815958,5.82,22.28

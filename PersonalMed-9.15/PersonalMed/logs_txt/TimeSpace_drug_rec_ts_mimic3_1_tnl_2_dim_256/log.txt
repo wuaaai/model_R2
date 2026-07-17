@@ -1,0 +1,185 @@
+parameter of dataset:
+patient_num: 15407
+visit_num: 18557
+cond_num: 273
+drug_num: 195
+proc_num: 204
+lab_num: 669
+inj_num:279 
+avg_visit: 1.2044525215810995
+avg_cond: 12.719297300210163
+avg_proc: 3.3713962386161556
+avg_drug: 34.252627041008786 
+--------------------------------------
+args params:
+epochs : 30
+test_epochs : 10
+lr : 0.0005
+model : TimeSpace
+device_id : 1
+seed : 222
+dataset : mimic3
+task : drug_rec_ts
+batch_size : 1
+dim : 256
+dropout : 0.7
+developer : False
+test : False
+notes : tnl_2_dim_256
+scheduler : True
+gamma : 0.2
+step_size : 25
+trans_num_heads : 2
+trans_num_layers : 2
+--------------------------------------
+Epoch 1
+Train Loss: 0.2605
+Validation Loss: 0.2496
+F1: 0.6124, Jaccard: 0.4413, ROC-AUC: 0.9245, PR-AUC: 0.7571, Run_Time: 893.145
+--------------------------------------
+Epoch 2
+Train Loss: 0.2481
+Validation Loss: 0.2546
+F1: 0.5868, Jaccard: 0.4153, ROC-AUC: 0.9225, PR-AUC: 0.7554, Run_Time: 890.294
+--------------------------------------
+Epoch 3
+Train Loss: 0.2437
+Validation Loss: 0.2687
+F1: 0.5456, Jaccard: 0.3751, ROC-AUC: 0.9233, PR-AUC: 0.7554, Run_Time: 889.687
+--------------------------------------
+Epoch 4
+Train Loss: 0.2411
+Validation Loss: 0.2767
+F1: 0.5235, Jaccard: 0.3545, ROC-AUC: 0.9229, PR-AUC: 0.7579, Run_Time: 893.807
+--------------------------------------
+Epoch 5
+Train Loss: 0.2391
+Validation Loss: 0.2465
+F1: 0.6148, Jaccard: 0.4438, ROC-AUC: 0.9286, PR-AUC: 0.7712, Run_Time: 894.341
+--------------------------------------
+Epoch 6
+Train Loss: 0.2371
+Validation Loss: 0.2579
+F1: 0.5618, Jaccard: 0.3907, ROC-AUC: 0.9272, PR-AUC: 0.7668, Run_Time: 891.120
+--------------------------------------
+Epoch 7
+Train Loss: 0.2338
+Validation Loss: 0.2890
+F1: 0.4990, Jaccard: 0.3324, ROC-AUC: 0.9244, PR-AUC: 0.7625, Run_Time: 883.795
+--------------------------------------
+Epoch 8
+Train Loss: 0.2326
+Validation Loss: 0.2407
+F1: 0.6313, Jaccard: 0.4613, ROC-AUC: 0.9327, PR-AUC: 0.7797, Run_Time: 889.725
+--------------------------------------
+Epoch 9
+Train Loss: 0.2305
+Validation Loss: 0.2349
+F1: 0.6598, Jaccard: 0.4923, ROC-AUC: 0.9351, PR-AUC: 0.7859, Run_Time: 895.175
+--------------------------------------
+Epoch 10
+Train Loss: 0.2277
+Validation Loss: 0.2555
+F1: 0.5951, Jaccard: 0.4236, ROC-AUC: 0.9332, PR-AUC: 0.7853, Run_Time: 899.397
+--------------------------------------
+Epoch 11
+Train Loss: 0.2275
+Validation Loss: 0.2438
+F1: 0.6136, Jaccard: 0.4426, ROC-AUC: 0.9339, PR-AUC: 0.7873, Run_Time: 900.375
+--------------------------------------
+Epoch 12
+Train Loss: 0.2245
+Validation Loss: 0.2334
+F1: 0.6750, Jaccard: 0.5095, ROC-AUC: 0.9358, PR-AUC: 0.7870, Run_Time: 897.413
+--------------------------------------
+Epoch 13
+Train Loss: 0.2238
+Validation Loss: 0.2358
+F1: 0.6523, Jaccard: 0.4840, ROC-AUC: 0.9353, PR-AUC: 0.7912, Run_Time: 892.766
+--------------------------------------
+Epoch 14
+Train Loss: 0.2226
+Validation Loss: 0.2405
+F1: 0.6437, Jaccard: 0.4746, ROC-AUC: 0.9351, PR-AUC: 0.7914, Run_Time: 894.080
+--------------------------------------
+Epoch 15
+Train Loss: 0.2214
+Validation Loss: 0.2309
+F1: 0.6761, Jaccard: 0.5106, ROC-AUC: 0.9372, PR-AUC: 0.7959, Run_Time: 897.436
+--------------------------------------
+Epoch 16
+Train Loss: 0.2199
+Validation Loss: 0.2277
+F1: 0.6783, Jaccard: 0.5132, ROC-AUC: 0.9387, PR-AUC: 0.7997, Run_Time: 894.482
+--------------------------------------
+Epoch 17
+Train Loss: 0.2185
+Validation Loss: 0.2283
+F1: 0.6833, Jaccard: 0.5190, ROC-AUC: 0.9386, PR-AUC: 0.7986, Run_Time: 885.744
+--------------------------------------
+Epoch 18
+Train Loss: 0.2164
+Validation Loss: 0.2277
+F1: 0.6855, Jaccard: 0.5215, ROC-AUC: 0.9390, PR-AUC: 0.8008, Run_Time: 886.278
+--------------------------------------
+Epoch 19
+Train Loss: 0.2163
+Validation Loss: 0.2260
+F1: 0.6881, Jaccard: 0.5245, ROC-AUC: 0.9398, PR-AUC: 0.8026, Run_Time: 896.034
+--------------------------------------
+Epoch 20
+Train Loss: 0.2147
+Validation Loss: 0.2304
+F1: 0.6850, Jaccard: 0.5209, ROC-AUC: 0.9373, PR-AUC: 0.7957, Run_Time: 893.941
+20 epoch Model saved !!!
+--------------------------------------
+Epoch 21
+Train Loss: 0.2136
+Validation Loss: 0.2276
+F1: 0.6919, Jaccard: 0.5290, ROC-AUC: 0.9390, PR-AUC: 0.8005, Run_Time: 884.517
+--------------------------------------
+Epoch 22
+Train Loss: 0.2125
+Validation Loss: 0.2264
+F1: 0.6855, Jaccard: 0.5215, ROC-AUC: 0.9397, PR-AUC: 0.8037, Run_Time: 890.110
+--------------------------------------
+Epoch 23
+Train Loss: 0.2113
+Validation Loss: 0.2299
+F1: 0.6707, Jaccard: 0.5045, ROC-AUC: 0.9389, PR-AUC: 0.7994, Run_Time: 886.654
+--------------------------------------
+Epoch 24
+Train Loss: 0.2099
+Validation Loss: 0.2272
+F1: 0.6982, Jaccard: 0.5363, ROC-AUC: 0.9397, PR-AUC: 0.8023, Run_Time: 881.036
+--------------------------------------
+Epoch 25
+Train Loss: 0.2083
+Validation Loss: 0.2510
+F1: 0.6182, Jaccard: 0.4474, ROC-AUC: 0.9348, PR-AUC: 0.7960, Run_Time: 886.945
+--------------------------------------
+Epoch 26
+Train Loss: 0.1996
+Validation Loss: 0.2229
+F1: 0.7016, Jaccard: 0.5404, ROC-AUC: 0.9416, PR-AUC: 0.8087, Run_Time: 886.284
+--------------------------------------
+Epoch 27
+Train Loss: 0.1966
+Validation Loss: 0.2235
+F1: 0.7055, Jaccard: 0.5451, ROC-AUC: 0.9418, PR-AUC: 0.8084, Run_Time: 883.767
+--------------------------------------
+Epoch 28
+Train Loss: 0.1938
+Validation Loss: 0.2231
+F1: 0.6963, Jaccard: 0.5341, ROC-AUC: 0.9419, PR-AUC: 0.8095, Run_Time: 886.560
+--------------------------------------
+Epoch 29
+Train Loss: 0.1922
+Validation Loss: 0.2240
+F1: 0.6994, Jaccard: 0.5378, ROC-AUC: 0.9417, PR-AUC: 0.8091, Run_Time: 881.535
+--------------------------------------
+Epoch 30
+Train Loss: 0.1911
+Validation Loss: 0.2236
+F1: 0.6982, Jaccard: 0.5363, ROC-AUC: 0.9414, PR-AUC: 0.8095, Run_Time: 886.107
+--------------------------------------

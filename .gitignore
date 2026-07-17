@@ -1,0 +1,8 @@
+# Large generated files
+*.pkl
+*.pkl.*
+# Protected data files
+10.txt
+formatted_data.json
+# Data directories
+PersonalMed-9.15/PersonalMed/data/

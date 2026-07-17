@@ -1,0 +1,24 @@
+model_path:
+./logs/Multi_DT_diag_pred_mimic3_16 _not monitor_单任务疾病预测_11.11_epoch_50_/best_model.ckpt
+F1:	0.4718 $\pm$ 0.0010 & 
+Jaccard:	0.3087 $\pm$ 0.0008 & 
+ROC-AUC:	0.9200 $\pm$ 0.0003 & 
+PR-AUC:	0.4833 $\pm$ 0.0010 & 
+code-10:	0.3920 $\pm$ 0.0009 & 
+code-20:	0.5768 $\pm$ 0.0008 & 
+code-30:	0.6895 $\pm$ 0.0008 & 
+code-40:	0.7655 $\pm$ 0.0012 & 
+code-50:	0.8211 $\pm$ 0.0008 & 
+code-60:	0.8610 $\pm$ 0.0006 & 
+code-70:	0.8893 $\pm$ 0.0007 & 
+code-80:	0.9115 $\pm$ 0.0007 & 
+visit-10:	0.5603 $\pm$ 0.0013 & 
+visit-20:	0.6174 $\pm$ 0.0004 & 
+visit-30:	0.7135 $\pm$ 0.0010 & 
+visit-40:	0.7839 $\pm$ 0.0012 & 
+visit-50:	0.8348 $\pm$ 0.0010 & 
+visit-60:	0.8710 $\pm$ 0.0007 & 
+visit-70:	0.8964 $\pm$ 0.0007 & 
+visit-80:	0.9169 $\pm$ 0.0008 & 
+sensitivity:	0.4496 $\pm$ 0.0017 & 
+specificity:	0.9778 $\pm$ 0.0002 & 

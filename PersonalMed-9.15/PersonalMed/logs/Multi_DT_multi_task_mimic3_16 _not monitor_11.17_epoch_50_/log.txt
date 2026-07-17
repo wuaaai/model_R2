@@ -1,0 +1,48 @@
+parameter of dataset:
+--- Task 0 (drug_rec) ---
+patient_num: 15407
+visit_num: 18557
+cond_num: 273
+drug_num: 195
+proc_num: 204
+lab_num: 669
+inj_num: 279
+avg_visit: 1.2044525215810995
+avg_cond: 12.719297300210163
+avg_proc: 3.3713962386161556
+avg_drug: 34.252627041008786
+
+--- Task 1 (diag_pred) ---
+patient_num: 15407
+visit_num: 18557
+cond_num: 272
+drug_num: 196
+proc_num: 204
+lab_num: 669
+inj_num: 279
+avg_visit: 1.2044525215810995
+avg_cond: 12.719297300210163
+avg_proc: 3.3713962386161556
+avg_drug: 34.252627041008786 
+--------------------------------------
+args params:
+epochs : 50
+test_epochs : 10
+lr : 0.0005
+model : Multi_DT
+device_id : 0
+seed : 222
+dataset : mimic3
+task : multi_task
+batch_size : 16
+dim : 128
+dropout : 0.6
+developer : False
+test : False
+notes : not monitor_11.17_epoch_50_
+scheduler : True
+gamma : 0.2
+step_size : 37
+trans_num_heads : 4
+trans_num_layers : 4
+--------------------------------------

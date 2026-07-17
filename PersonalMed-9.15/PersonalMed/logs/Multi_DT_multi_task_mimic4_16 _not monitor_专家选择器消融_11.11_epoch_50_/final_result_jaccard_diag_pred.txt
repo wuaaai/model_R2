@@ -1,0 +1,24 @@
+model_path: ./logs/Multi_DT_multi_task_mimic4_16 _not monitor_专家选择器消融_11.11_epoch_50_/best_model_jaccard.ckpt
+【Diagnosis Prediction】
+F1:	0.4738 ± 0.0007 & 
+Jaccard:	0.3105 ± 0.0006 & 
+ROC-AUC:	0.9269 ± 0.0003 & 
+PR-AUC:	0.5182 ± 0.0010 & 
+code-10:	0.3728 ± 0.0005 & 
+code-20:	0.5658 ± 0.0008 & 
+code-30:	0.6879 ± 0.0008 & 
+code-40:	0.7707 ± 0.0007 & 
+code-50:	0.8280 ± 0.0006 & 
+code-60:	0.8678 ± 0.0007 & 
+code-70:	0.8970 ± 0.0005 & 
+code-80:	0.9188 ± 0.0005 & 
+visit-10:	0.5951 ± 0.0008 & 
+visit-20:	0.6219 ± 0.0009 & 
+visit-30:	0.7136 ± 0.0008 & 
+visit-40:	0.7892 ± 0.0007 & 
+visit-50:	0.8418 ± 0.0005 & 
+visit-60:	0.8779 ± 0.0006 & 
+visit-70:	0.9047 ± 0.0005 & 
+visit-80:	0.9246 ± 0.0006 & 
+sensitivity:	0.6976 ± 0.0009 & 
+specificity:	0.9274 ± 0.0002 & 

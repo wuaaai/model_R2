@@ -1,0 +1,23 @@
+model_path:./logs/Transformer_diag_pred_mimic3_2/best_model.ckpt
+F1:	0.1458 $\pm$ 0.0208 & 
+Jaccard:	0.0788 $\pm$ 0.0121 & 
+ROC-AUC:	0.7068 $\pm$ 0.0021 & 
+PR-AUC:	0.1905 $\pm$ 0.0040 & 
+code-10:	0.1751 $\pm$ 0.0175 & 
+code-20:	0.4166 $\pm$ 0.0056 & 
+code-30:	0.5195 $\pm$ 0.0010 & 
+code-40:	0.6088 $\pm$ 0.0060 & 
+code-50:	0.6761 $\pm$ 0.0020 & 
+code-60:	0.7368 $\pm$ 0.0039 & 
+code-70:	0.7653 $\pm$ 0.0050 & 
+code-80:	0.7938 $\pm$ 0.0062 & 
+visit-10:	0.2450 $\pm$ 0.0150 & 
+visit-20:	0.4244 $\pm$ 0.0015 & 
+visit-30:	0.5210 $\pm$ 0.0006 & 
+visit-40:	0.6043 $\pm$ 0.0071 & 
+visit-50:	0.6670 $\pm$ 0.0002 & 
+visit-60:	0.7226 $\pm$ 0.0061 & 
+visit-70:	0.7485 $\pm$ 0.0061 & 
+visit-80:	0.7785 $\pm$ 0.0064 & 
+sensitivity:	0.1036 $\pm$ 0.0124 & 
+specificity:	0.9767 $\pm$ 0.0016 & 

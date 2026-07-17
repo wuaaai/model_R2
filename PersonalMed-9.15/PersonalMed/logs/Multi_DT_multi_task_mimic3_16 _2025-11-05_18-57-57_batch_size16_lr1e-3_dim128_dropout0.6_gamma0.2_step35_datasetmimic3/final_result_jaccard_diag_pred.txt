@@ -1,0 +1,24 @@
+model_path: ./logs/Multi_DT_multi_task_mimic3_16 _2025-11-05_18-57-57_batch_size16_lr1e-3_dim128_dropout0.6_gamma0.2_step35_datasetmimic3/best_model_jaccard.ckpt
+【Diagnosis Prediction】
+F1:	0.4390 ± 0.0008 & 
+Jaccard:	0.2812 ± 0.0006 & 
+ROC-AUC:	0.9170 ± 0.0004 & 
+PR-AUC:	0.4640 ± 0.0015 & 
+code-10:	0.3789 ± 0.0018 & 
+code-20:	0.5620 ± 0.0019 & 
+code-30:	0.6770 ± 0.0017 & 
+code-40:	0.7578 ± 0.0014 & 
+code-50:	0.8151 ± 0.0011 & 
+code-60:	0.8561 ± 0.0011 & 
+code-70:	0.8862 ± 0.0010 & 
+code-80:	0.9093 ± 0.0010 & 
+visit-10:	0.5434 ± 0.0015 & 
+visit-20:	0.6051 ± 0.0021 & 
+visit-30:	0.7034 ± 0.0017 & 
+visit-40:	0.7773 ± 0.0013 & 
+visit-50:	0.8307 ± 0.0011 & 
+visit-60:	0.8681 ± 0.0010 & 
+visit-70:	0.8957 ± 0.0010 & 
+visit-80:	0.9167 ± 0.0010 & 
+sensitivity:	0.6508 ± 0.0021 & 
+specificity:	0.9348 ± 0.0002 & 

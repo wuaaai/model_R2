@@ -1,0 +1,24 @@
+model_path: ./logs/Multi_DT_multi_task_mimic3_8 _not monitor_10.28_epoch_50_/best_model.ckpt
+【Diagnosis Prediction】
+F1:	0.4407 ± 0.0011 & 
+Jaccard:	0.2827 ± 0.0009 & 
+ROC-AUC:	0.9176 ± 0.0005 & 
+PR-AUC:	0.4687 ± 0.0020 & 
+code-10:	0.3805 ± 0.0012 & 
+code-20:	0.5644 ± 0.0012 & 
+code-30:	0.6808 ± 0.0014 & 
+code-40:	0.7612 ± 0.0012 & 
+code-50:	0.8173 ± 0.0009 & 
+code-60:	0.8569 ± 0.0014 & 
+code-70:	0.8876 ± 0.0011 & 
+code-80:	0.9100 ± 0.0010 & 
+visit-10:	0.5462 ± 0.0019 & 
+visit-20:	0.6066 ± 0.0015 & 
+visit-30:	0.7073 ± 0.0011 & 
+visit-40:	0.7808 ± 0.0010 & 
+visit-50:	0.8325 ± 0.0007 & 
+visit-60:	0.8687 ± 0.0014 & 
+visit-70:	0.8964 ± 0.0012 & 
+visit-80:	0.9166 ± 0.0011 & 
+sensitivity:	0.6525 ± 0.0019 & 
+specificity:	0.9349 ± 0.0003 & 

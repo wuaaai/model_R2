@@ -1,0 +1,24 @@
+model_path: ./logs/Multi_DT_multi_task_mimic4_16 _not monitor_MOE消融_11.11_epoch_50_/best_model.ckpt
+【Diagnosis Prediction】
+F1:	0.4786 ± 0.0007 & 
+Jaccard:	0.3146 ± 0.0006 & 
+ROC-AUC:	0.9280 ± 0.0002 & 
+PR-AUC:	0.5265 ± 0.0006 & 
+code-10:	0.3768 ± 0.0009 & 
+code-20:	0.5719 ± 0.0009 & 
+code-30:	0.6949 ± 0.0008 & 
+code-40:	0.7753 ± 0.0005 & 
+code-50:	0.8316 ± 0.0005 & 
+code-60:	0.8710 ± 0.0003 & 
+code-70:	0.8985 ± 0.0005 & 
+code-80:	0.9198 ± 0.0004 & 
+visit-10:	0.6017 ± 0.0012 & 
+visit-20:	0.6285 ± 0.0009 & 
+visit-30:	0.7203 ± 0.0008 & 
+visit-40:	0.7931 ± 0.0006 & 
+visit-50:	0.8442 ± 0.0005 & 
+visit-60:	0.8804 ± 0.0005 & 
+visit-70:	0.9056 ± 0.0007 & 
+visit-80:	0.9251 ± 0.0005 & 
+sensitivity:	0.7045 ± 0.0010 & 
+specificity:	0.9281 ± 0.0001 & 

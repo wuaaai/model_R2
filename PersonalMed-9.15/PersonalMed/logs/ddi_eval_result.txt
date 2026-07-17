@@ -1,0 +1,8 @@
+DDI Evaluation (mimic3)
+Checkpoint: logs/Multi_DT_multi_task_mimic3_16 _2025-11-10_00-41-05_batch_size16_lr5e-4_dim128_dropout0.6_gamma0.2_step37_datasetmimic3/best_model.ckpt
+Threshold: 0.5
+Samples: 2751
+Avg pred drugs: 39.51
+Total pairs: 2642866
+DDI pairs: 118412
+DDI Rate: 0.057487

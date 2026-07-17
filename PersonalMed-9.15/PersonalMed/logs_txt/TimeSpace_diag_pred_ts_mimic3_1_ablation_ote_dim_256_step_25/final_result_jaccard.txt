@@ -1,0 +1,23 @@
+model_path:./logs/TimeSpace_diag_pred_ts_mimic3_1_ablation_ote_dim_256_step_25/best_model_jaccard.ckpt
+F1:	0.4184 $\pm$ 0.0013 & 
+Jaccard:	0.2646 $\pm$ 0.0010 & 
+ROC-AUC:	0.9231 $\pm$ 0.0005 & 
+PR-AUC:	0.5092 $\pm$ 0.0014 & 
+code-10:	0.4138 $\pm$ 0.0012 & 
+code-20:	0.5980 $\pm$ 0.0011 & 
+code-30:	0.7076 $\pm$ 0.0013 & 
+code-40:	0.7820 $\pm$ 0.0014 & 
+code-50:	0.8344 $\pm$ 0.0014 & 
+code-60:	0.8720 $\pm$ 0.0013 & 
+code-70:	0.8970 $\pm$ 0.0012 & 
+code-80:	0.9179 $\pm$ 0.0011 & 
+visit-10:	0.5898 $\pm$ 0.0016 & 
+visit-20:	0.6393 $\pm$ 0.0014 & 
+visit-30:	0.7321 $\pm$ 0.0012 & 
+visit-40:	0.8016 $\pm$ 0.0014 & 
+visit-50:	0.8492 $\pm$ 0.0012 & 
+visit-60:	0.8828 $\pm$ 0.0011 & 
+visit-70:	0.9053 $\pm$ 0.0010 & 
+visit-80:	0.9239 $\pm$ 0.0010 & 
+sensitivity:	0.3068 $\pm$ 0.0017 & 
+specificity:	0.9929 $\pm$ 0.0000 & 

@@ -1,0 +1,120 @@
+Epoch 1
+Train Loss: 0.9675
+Validation Loss: 0.2994
+F1: 0.0303, Jaccard: 0.0154, ROC-AUC: 0.5211, PR-AUC: 0.0456
+--------------------------------------
+Epoch 2
+Train Loss: 0.3053
+Validation Loss: 0.3888
+F1: 0.0183, Jaccard: 0.0093, ROC-AUC: 0.5577, PR-AUC: 0.0574
+--------------------------------------
+Epoch 3
+Train Loss: 0.2561
+Validation Loss: 0.3552
+F1: 0.0183, Jaccard: 0.0093, ROC-AUC: 0.5542, PR-AUC: 0.0603
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------
+Epoch 1
+Train Loss: 1.1037
+Validation Loss: 0.5185
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7013, PR-AUC: 0.2834
+--------------------------------------
+Epoch 2
+Train Loss: 0.5312
+Validation Loss: 0.5673
+F1: 0.1802, Jaccard: 0.0990, ROC-AUC: 0.7197, PR-AUC: 0.3192
+--------------------------------------
+Epoch 3
+Train Loss: 0.4497
+Validation Loss: 0.5296
+F1: 0.2333, Jaccard: 0.1321, ROC-AUC: 0.7253, PR-AUC: 0.3478
+--------------------------------------

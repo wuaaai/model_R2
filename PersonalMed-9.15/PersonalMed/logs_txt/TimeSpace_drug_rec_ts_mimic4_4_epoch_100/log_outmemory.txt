@@ -1,0 +1,1100 @@
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1457, in relu
+    result = torch.relu(input)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 254.00 MiB (GPU 2; 23.69 GiB total capacity; 23.03 GiB already allocated; 8.88 MiB free; 23.29 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 292.00 MiB (GPU 2; 23.69 GiB total capacity; 22.80 GiB already allocated; 238.88 MiB free; 23.06 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 250.00 MiB (GPU 2; 23.69 GiB total capacity; 22.48 GiB already allocated; 238.88 MiB free; 23.06 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 280.00 MiB (GPU 2; 23.69 GiB total capacity; 23.15 GiB already allocated; 22.88 MiB free; 23.28 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 608, in _ff_block
+    return self.dropout2(x)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 168.00 MiB (GPU 2; 23.69 GiB total capacity; 23.03 GiB already allocated; 110.88 MiB free; 23.19 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 486.00 MiB (GPU 2; 23.69 GiB total capacity; 22.53 GiB already allocated; 346.88 MiB free; 22.96 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4767, in _in_projection_packed
+    proj = proj.unflatten(-1, (3, E)).unsqueeze(0).transpose(0, -2).squeeze(-2).contiguous()
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 408.00 MiB (GPU 2; 23.69 GiB total capacity; 22.75 GiB already allocated; 254.88 MiB free; 23.05 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 290.00 MiB (GPU 2; 23.69 GiB total capacity; 22.59 GiB already allocated; 170.88 MiB free; 23.13 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 326.00 MiB (GPU 2; 23.69 GiB total capacity; 22.57 GiB already allocated; 232.88 MiB free; 23.07 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 608, in _ff_block
+    return self.dropout2(x)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 130.00 MiB (GPU 2; 23.69 GiB total capacity; 23.09 GiB already allocated; 56.88 MiB free; 23.24 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 272.00 MiB (GPU 2; 23.69 GiB total capacity; 22.90 GiB already allocated; 140.88 MiB free; 23.16 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 602.00 MiB (GPU 2; 23.69 GiB total capacity; 21.92 GiB already allocated; 388.88 MiB free; 22.92 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 334.00 MiB (GPU 2; 23.69 GiB total capacity; 22.59 GiB already allocated; 162.88 MiB free; 23.14 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1457, in relu
+    result = torch.relu(input)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 396.00 MiB (GPU 2; 23.69 GiB total capacity; 22.82 GiB already allocated; 252.88 MiB free; 23.05 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 314, in forward
+    x = self.dropout(self.embeddings[feature_key](x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 194.00 MiB (GPU 2; 23.69 GiB total capacity; 23.18 GiB already allocated; 56.88 MiB free; 23.24 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4767, in _in_projection_packed
+    proj = proj.unflatten(-1, (3, E)).unsqueeze(0).transpose(0, -2).squeeze(-2).contiguous()
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 350.00 MiB (GPU 2; 23.69 GiB total capacity; 22.73 GiB already allocated; 244.88 MiB free; 23.06 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4767, in _in_projection_packed
+    proj = proj.unflatten(-1, (3, E)).unsqueeze(0).transpose(0, -2).squeeze(-2).contiguous()
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 406.00 MiB (GPU 2; 23.69 GiB total capacity; 22.88 GiB already allocated; 172.88 MiB free; 23.13 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 132.00 MiB (GPU 2; 23.69 GiB total capacity; 22.83 GiB already allocated; 122.88 MiB free; 23.18 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 314, in forward
+    x = self.dropout(self.embeddings[feature_key](x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 194.00 MiB (GPU 2; 23.69 GiB total capacity; 23.16 GiB already allocated; 72.88 MiB free; 23.23 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 272.00 MiB (GPU 2; 23.69 GiB total capacity; 22.86 GiB already allocated; 134.88 MiB free; 23.17 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 238.00 MiB (GPU 2; 23.69 GiB total capacity; 22.84 GiB already allocated; 178.88 MiB free; 23.12 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 660.00 MiB (GPU 2; 23.69 GiB total capacity; 22.56 GiB already allocated; 332.88 MiB free; 22.97 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4765, in _in_projection_packed
+    proj = linear(q, w, b)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 482.00 MiB (GPU 2; 23.69 GiB total capacity; 22.57 GiB already allocated; 424.88 MiB free; 22.88 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 598.00 MiB (GPU 2; 23.69 GiB total capacity; 22.73 GiB already allocated; 114.88 MiB free; 23.19 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4767, in _in_projection_packed
+    proj = proj.unflatten(-1, (3, E)).unsqueeze(0).transpose(0, -2).squeeze(-2).contiguous()
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 628.00 MiB (GPU 2; 23.69 GiB total capacity; 22.72 GiB already allocated; 250.88 MiB free; 23.05 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1457, in relu
+    result = torch.relu(input)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 260.00 MiB (GPU 2; 23.69 GiB total capacity; 22.87 GiB already allocated; 144.88 MiB free; 23.16 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4765, in _in_projection_packed
+    proj = linear(q, w, b)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 568.00 MiB (GPU 2; 23.69 GiB total capacity; 22.83 GiB already allocated; 196.88 MiB free; 23.11 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 230.00 MiB (GPU 2; 23.69 GiB total capacity; 22.80 GiB already allocated; 92.88 MiB free; 23.21 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 526.00 MiB (GPU 2; 23.69 GiB total capacity; 22.61 GiB already allocated; 268.88 MiB free; 23.04 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 240.00 MiB (GPU 2; 23.69 GiB total capacity; 22.95 GiB already allocated; 226.88 MiB free; 23.08 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 474.00 MiB (GPU 2; 23.69 GiB total capacity; 22.86 GiB already allocated; 84.88 MiB free; 23.21 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 574.00 MiB (GPU 2; 23.69 GiB total capacity; 22.62 GiB already allocated; 324.88 MiB free; 22.98 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/dropout.py", line 59, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1252, in dropout
+    return _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 334.00 MiB (GPU 2; 23.69 GiB total capacity; 22.56 GiB already allocated; 188.88 MiB free; 23.11 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 288.00 MiB (GPU 2; 23.69 GiB total capacity; 23.11 GiB already allocated; 28.88 MiB free; 23.27 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 464.00 MiB (GPU 2; 23.69 GiB total capacity; 22.56 GiB already allocated; 276.88 MiB free; 23.03 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 522.00 MiB (GPU 2; 23.69 GiB total capacity; 22.50 GiB already allocated; 398.88 MiB free; 22.91 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1457, in relu
+    result = torch.relu(input)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 444.00 MiB (GPU 2; 23.69 GiB total capacity; 22.63 GiB already allocated; 304.88 MiB free; 23.00 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 562.00 MiB (GPU 2; 23.69 GiB total capacity; 22.21 GiB already allocated; 358.88 MiB free; 22.95 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 548.00 MiB (GPU 2; 23.69 GiB total capacity; 22.77 GiB already allocated; 172.88 MiB free; 23.13 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 1457, in relu
+    result = torch.relu(input)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 402.00 MiB (GPU 2; 23.69 GiB total capacity; 23.03 GiB already allocated; 14.88 MiB free; 23.28 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 162.00 MiB (GPU 2; 23.69 GiB total capacity; 22.95 GiB already allocated; 54.88 MiB free; 23.24 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 4765, in _in_projection_packed
+    proj = linear(q, w, b)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 568.00 MiB (GPU 2; 23.69 GiB total capacity; 22.79 GiB already allocated; 260.88 MiB free; 23.04 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 253, in forward
+    event_transformer_output = self.transformer[0](event_tensor_reshaped)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 592, in forward
+    x = self.norm2(x + self._ff_block(x))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 607, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 768.00 MiB (GPU 2; 23.69 GiB total capacity; 22.70 GiB already allocated; 356.88 MiB free; 22.95 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------
+Traceback (most recent call last):
+  File "/home/workstation/mushi/PersonalMed/trainer.py", line 43, in training
+    out = model(data)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/mushi/PersonalMed/models/TimeSpace.py", line 262, in forward
+    spatial_information_output = self.transformer[1](event_tensor_reshaped + SGE_output)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/workstation/.conda/envs/mushi/lib/python3.9/site-packages/torch/nn/functional.py", line 5373, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 628.00 MiB (GPU 2; 23.69 GiB total capacity; 22.19 GiB already allocated; 354.88 MiB free; 22.95 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+--------------------------------------

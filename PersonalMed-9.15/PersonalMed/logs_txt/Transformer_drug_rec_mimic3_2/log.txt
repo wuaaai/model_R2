@@ -1,0 +1,15 @@
+Epoch 1
+Train Loss: 1.1262
+Validation Loss: 0.7574
+F1: 0.4306, Jaccard: 0.2744, ROC-AUC: 0.7144, PR-AUC: 0.5684
+--------------------------------------
+Epoch 2
+Train Loss: 0.7082
+Validation Loss: 0.8274
+F1: 0.4277, Jaccard: 0.2721, ROC-AUC: 0.7480, PR-AUC: 0.5955
+--------------------------------------
+Epoch 3
+Train Loss: 0.5710
+Validation Loss: 0.7946
+F1: 0.4665, Jaccard: 0.3042, ROC-AUC: 0.7678, PR-AUC: 0.6229
+--------------------------------------

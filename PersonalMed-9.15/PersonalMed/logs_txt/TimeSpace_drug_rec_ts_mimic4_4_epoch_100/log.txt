@@ -1,0 +1,34 @@
+parameter of dataset:
+patient_num: 43170
+visit_num: 54166
+cond_num: 277
+drug_num: 200
+proc_num: 222
+lab_num: 841
+inj_num:325 
+avg_visit: 1.2547139217048877
+avg_cond: 14.70968873463058
+avg_proc: 3.2842004209282574
+avg_drug: 35.84898275671085 
+--------------------------------------
+args params:
+epochs : 100
+test_epochs : 10
+lr : 0.0005
+model : TimeSpace
+device_id : 2
+seed : 222
+dataset : mimic4
+task : drug_rec_ts
+batch_size : 4
+dim : 128
+dropout : 0.7
+developer : False
+test : True
+notes : epoch_100
+scheduler : False
+gamma : 0.2
+step_size : 20
+trans_num_heads : 4
+trans_num_layers : 4
+--------------------------------------

@@ -1,0 +1,38 @@
+[
+  {
+    "model": "Multi_DT (w/o MoE)",
+    "params_M": 1.49,
+    "size_MB": 5.7,
+    "time_ms": 7.42,
+    "std_ms": 1.28,
+    "throughput": 2156.9,
+    "gpu_mib": 8.1
+  },
+  {
+    "model": "Multi_DT (MoE)",
+    "params_M": 2.21,
+    "size_MB": 8.5,
+    "time_ms": 32.64,
+    "std_ms": 4.26,
+    "throughput": 490.1,
+    "gpu_mib": 0.0
+  },
+  {
+    "model": "TimeSpace",
+    "params_M": 5.82,
+    "size_MB": 22.3,
+    "time_ms": 610.58,
+    "std_ms": 16.74,
+    "throughput": 26.2,
+    "gpu_mib": 0.0
+  },
+  {
+    "model": "PersonalMed",
+    "params_M": 2839.53,
+    "size_MB": 10832.0,
+    "time_ms": "ERR",
+    "std_ms": "ERR",
+    "throughput": "ERR",
+    "gpu_mib": "ERR"
+  }
+]

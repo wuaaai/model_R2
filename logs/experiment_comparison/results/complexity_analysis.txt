@@ -1,0 +1,29 @@
+模型时间复杂度理论分析
+符号: V=visit(5), M=monitor(20), E=event(10), D=embedding(128)
+      N=图中节点数, K=expert数, H=hidden_dim, S=Transformer层数
+
+
+--- GRU (baseline) ---
+  total: O(V * E * D + V * D^2)
+  bottleneck: 单层 GRU 编码，无 monitor/GNN/Transformer，最轻量
+  space: O(V * D + |vocab| * D)
+
+--- Multi_DT (w/o MoE) ---
+  total: O(V * E * D + V * D^2)
+  bottleneck: 多特征 GRU + Feature Attention, 无 monitor/MoE
+  space: O(V * D + F * D + |vocab| * D)
+
+--- Multi_DT (MoE) ---
+  total: O(V * E * D + V * D^2 + K * D * H_hidden)
+  bottleneck: K=19 个领域专家+2个任务专家, 但无 monitor/GNN
+  space: O(V * D + K * D * H + |vocab| * D)
+
+--- PersonalMed ---
+  total: O(V * M * D^2 + N * D^2 * |E_type| + V * E * D)
+  bottleneck: HeteroGNN 消息传递（O(N*D^2)）+ 多特征双层 GRU, 显存消耗大
+  space: O(V * M * D + N * D + |vocab| * D)
+
+--- TimeSpace ---
+  total: O(V * M * S * (E^2 * D + E * D^2) + V * D^2)
+  bottleneck: 4层 Transformer 自注意力(O(E^2*D)) + 2个 GE 可学习权重矩阵
+  space: O(V * M * E * D + S * E^2)

@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Multi-scenario robustness analysis with bootstrap 95\% CI (B=2,000) on MIMIC-III.}
+\label{tab:rq4_robustness}
+\begin{tabular}{llcccc}
+\toprule
+Scenario & Group & F1 & Jaccard & ROC-AUC & PR-AUC \\
+\midrule
+  Comorbidity & Low & 0.6593 [0.6451,0.6730] & 0.4917 [0.4761,0.5072] & 0.9327 [0.9277,0.9371] & 0.7539 [0.7396,0.7678] \\
+   & Medium & 0.6525 [0.6389,0.6670] & 0.4842 [0.4694,0.5003] & 0.9184 [0.9139,0.9231] & 0.7351 [0.7206,0.7500] \\
+   & High & 0.6787 [0.6662,0.6908] & 0.5137 [0.4995,0.5276] & 0.9157 [0.9114,0.9200] & 0.7627 [0.7498,0.7755] \\
+\midrule
+  Rare Disease & Has_Rare & 0.6463 [0.6142,0.6787] & 0.4774 [0.4432,0.5137] & 0.9134 [0.9023,0.9244] & 0.7403 [0.7007,0.7793] \\
+   & No_Rare & 0.6653 [0.6569,0.6735] & 0.4985 [0.4891,0.5077] & 0.9241 [0.9213,0.9268] & 0.7522 [0.7440,0.7606] \\
+\midrule
+  Acute/Chronic & Acute_Dominant & 0.6916 [0.6548,0.7266] & 0.5286 [0.4867,0.5706] & 0.9407 [0.9306,0.9499] & 0.7692 [0.7379,0.8001] \\
+   & Chronic_Dominant & 0.6627 [0.6549,0.6704] & 0.4955 [0.4869,0.5042] & 0.9225 [0.9199,0.9255] & 0.7506 [0.7424,0.7588] \\
+\midrule
+\bottomrule
+\end{tabular}
+\vspace{4pt}
+\footnotesize Values shown as mean [95\% bootstrap CI]. B=2,000 patient-level bootstrap resamples.
+\end{table}

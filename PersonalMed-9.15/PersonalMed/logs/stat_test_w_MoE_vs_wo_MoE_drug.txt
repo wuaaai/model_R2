@@ -1,0 +1,14 @@
+Statistical Test Report
+============================================================
+Method A: w_MoE (logs/Multi_DT_multi_task_mimic3_16 _2025-11-10_00-41-05_batch_size16_lr5e-4_dim128_dropout0.6_gamma0.2_step37_datasetmimic3/best_model.ckpt)
+Method B: wo_MoE (logs/Multi_DT_multi_task_mimic3_16 _not monitor_MOEÏûÈÚ_11.11_epoch_50_/best_model.ckpt)
+Task: drug
+Bootstrap iterations: 10000
+Threshold: 0.5
+
+Metric         Mean A   Mean B     Diff    p-val                 95% CI  Cohen d  Signif.
+----------------------------------------------------------------------------------------
+jaccard        0.4997   0.4963   0.0034   0.1132      [-0.0008, 0.0076]   0.0174     n.s.
+f1             0.6450   0.6390   0.0060   0.0016       [0.0022, 0.0098]   0.0342       **
+precision      0.6322   0.6113   0.0209   0.0000       [0.0170, 0.0248]   0.0942      ***
+recall         0.7440   0.7644  -0.0204   0.0000     [-0.0245, -0.0163]  -0.1116      ***

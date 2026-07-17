@@ -1,0 +1,500 @@
+parameter of dataset:
+--- Task 0 (drug_rec) ---
+patient_num: 43170
+visit_num: 54166
+cond_num: 277
+drug_num: 200
+proc_num: 222
+lab_num: 841
+inj_num: 325
+avg_visit: 1.2547139217048877
+avg_cond: 14.70968873463058
+avg_proc: 3.2842004209282574
+avg_drug: 35.84898275671085
+
+--- Task 1 (diag_pred) ---
+patient_num: 43170
+visit_num: 54166
+cond_num: 276
+drug_num: 201
+proc_num: 222
+lab_num: 841
+inj_num: 325
+avg_visit: 1.2547139217048877
+avg_cond: 14.70968873463058
+avg_proc: 3.2842004209282574
+avg_drug: 35.84898275671085 
+--------------------------------------
+args params:
+epochs : 50
+test_epochs : 10
+lr : 0.0005
+model : Multi_DT
+device_id : 0
+seed : 222
+dataset : mimic4
+task : multi_task
+batch_size : 16
+dim : 512
+dropout : 0.6
+developer : False
+test : False
+notes : 2025-11-06_15-11-02_batch_size32_lr5e-4_dim512_dropout0.6_gamma0.2_step35_datasetmimic4
+scheduler : True
+gamma : 0.2
+step_size : 35
+trans_num_heads : 4
+trans_num_layers : 4
+--------------------------------------
+Epoch 1
+Train Loss: 0.0770
+Validation Loss: drug_rec: 0.3557, diag_pred: 0.4020
+=== Task: drug_rec ===
+F1: 0.6593, Jaccard: 0.4917, ROC-AUC: 0.9235, PR-AUC: 0.7517
+=== Task: diag_pred ===
+F1: 0.4414, Jaccard: 0.2832, ROC-AUC: 0.9149, PR-AUC: 0.4653
+Run_Time: 468.726
+--------------------------------------
+Epoch 2
+Train Loss: 0.0735
+Validation Loss: drug_rec: 0.3486, diag_pred: 0.3969
+=== Task: drug_rec ===
+F1: 0.6639, Jaccard: 0.4969, ROC-AUC: 0.9269, PR-AUC: 0.7623
+=== Task: diag_pred ===
+F1: 0.4502, Jaccard: 0.2905, ROC-AUC: 0.9192, PR-AUC: 0.4832
+Run_Time: 467.476
+--------------------------------------
+Epoch 3
+Train Loss: 0.0724
+Validation Loss: drug_rec: 0.3370, diag_pred: 0.3969
+=== Task: drug_rec ===
+F1: 0.6703, Jaccard: 0.5041, ROC-AUC: 0.9272, PR-AUC: 0.7645
+=== Task: diag_pred ===
+F1: 0.4536, Jaccard: 0.2934, ROC-AUC: 0.9214, PR-AUC: 0.4912
+Run_Time: 465.650
+--------------------------------------
+Epoch 4
+Train Loss: 0.0717
+Validation Loss: drug_rec: 0.3435, diag_pred: 0.3925
+=== Task: drug_rec ===
+F1: 0.6675, Jaccard: 0.5010, ROC-AUC: 0.9287, PR-AUC: 0.7680
+=== Task: diag_pred ===
+F1: 0.4595, Jaccard: 0.2983, ROC-AUC: 0.9227, PR-AUC: 0.4977
+Run_Time: 466.660
+--------------------------------------
+Epoch 5
+Train Loss: 0.0712
+Validation Loss: drug_rec: 0.3408, diag_pred: 0.3966
+=== Task: drug_rec ===
+F1: 0.6700, Jaccard: 0.5037, ROC-AUC: 0.9284, PR-AUC: 0.7667
+=== Task: diag_pred ===
+F1: 0.4628, Jaccard: 0.3011, ROC-AUC: 0.9235, PR-AUC: 0.5016
+Run_Time: 465.563
+--------------------------------------
+Epoch 6
+Train Loss: 0.0708
+Validation Loss: drug_rec: 0.3369, diag_pred: 0.3874
+=== Task: drug_rec ===
+F1: 0.6762, Jaccard: 0.5108, ROC-AUC: 0.9298, PR-AUC: 0.7703
+=== Task: diag_pred ===
+F1: 0.4658, Jaccard: 0.3036, ROC-AUC: 0.9243, PR-AUC: 0.5044
+Run_Time: 466.333
+--------------------------------------
+Epoch 7
+Train Loss: 0.0704
+Validation Loss: drug_rec: 0.3395, diag_pred: 0.3843
+=== Task: drug_rec ===
+F1: 0.6720, Jaccard: 0.5060, ROC-AUC: 0.9299, PR-AUC: 0.7714
+=== Task: diag_pred ===
+F1: 0.4676, Jaccard: 0.3052, ROC-AUC: 0.9247, PR-AUC: 0.5069
+Run_Time: 465.255
+--------------------------------------
+Epoch 8
+Train Loss: 0.0700
+Validation Loss: drug_rec: 0.3407, diag_pred: 0.3911
+=== Task: drug_rec ===
+F1: 0.6722, Jaccard: 0.5062, ROC-AUC: 0.9294, PR-AUC: 0.7700
+=== Task: diag_pred ===
+F1: 0.4672, Jaccard: 0.3048, ROC-AUC: 0.9252, PR-AUC: 0.5082
+Run_Time: 468.180
+--------------------------------------
+Epoch 9
+Train Loss: 0.0697
+Validation Loss: drug_rec: 0.3359, diag_pred: 0.3818
+=== Task: drug_rec ===
+F1: 0.6754, Jaccard: 0.5099, ROC-AUC: 0.9300, PR-AUC: 0.7716
+=== Task: diag_pred ===
+F1: 0.4722, Jaccard: 0.3091, ROC-AUC: 0.9253, PR-AUC: 0.5100
+Run_Time: 465.790
+--------------------------------------
+Epoch 10
+Train Loss: 0.0695
+Validation Loss: drug_rec: 0.3386, diag_pred: 0.3901
+=== Task: drug_rec ===
+F1: 0.6759, Jaccard: 0.5105, ROC-AUC: 0.9307, PR-AUC: 0.7737
+=== Task: diag_pred ===
+F1: 0.4640, Jaccard: 0.3021, ROC-AUC: 0.9256, PR-AUC: 0.5105
+Run_Time: 464.582
+--------------------------------------
+Epoch 11
+Train Loss: 0.0691
+Validation Loss: drug_rec: 0.3335, diag_pred: 0.3809
+=== Task: drug_rec ===
+F1: 0.6786, Jaccard: 0.5136, ROC-AUC: 0.9307, PR-AUC: 0.7733
+=== Task: diag_pred ===
+F1: 0.4690, Jaccard: 0.3063, ROC-AUC: 0.9260, PR-AUC: 0.5128
+Run_Time: 447.671
+--------------------------------------
+Epoch 12
+Train Loss: 0.0688
+Validation Loss: drug_rec: 0.3339, diag_pred: 0.3835
+=== Task: drug_rec ===
+F1: 0.6754, Jaccard: 0.5099, ROC-AUC: 0.9301, PR-AUC: 0.7719
+=== Task: diag_pred ===
+F1: 0.4706, Jaccard: 0.3077, ROC-AUC: 0.9261, PR-AUC: 0.5149
+Run_Time: 420.123
+--------------------------------------
+Epoch 13
+Train Loss: 0.0686
+Validation Loss: drug_rec: 0.3386, diag_pred: 0.3848
+=== Task: drug_rec ===
+F1: 0.6766, Jaccard: 0.5113, ROC-AUC: 0.9306, PR-AUC: 0.7717
+=== Task: diag_pred ===
+F1: 0.4713, Jaccard: 0.3083, ROC-AUC: 0.9262, PR-AUC: 0.5142
+Run_Time: 458.103
+--------------------------------------
+Epoch 14
+Train Loss: 0.0684
+Validation Loss: drug_rec: 0.3345, diag_pred: 0.3802
+=== Task: drug_rec ===
+F1: 0.6776, Jaccard: 0.5124, ROC-AUC: 0.9301, PR-AUC: 0.7716
+=== Task: diag_pred ===
+F1: 0.4715, Jaccard: 0.3085, ROC-AUC: 0.9264, PR-AUC: 0.5147
+Run_Time: 470.389
+--------------------------------------
+Epoch 15
+Train Loss: 0.0682
+Validation Loss: drug_rec: 0.3365, diag_pred: 0.3833
+=== Task: drug_rec ===
+F1: 0.6772, Jaccard: 0.5119, ROC-AUC: 0.9305, PR-AUC: 0.7725
+=== Task: diag_pred ===
+F1: 0.4704, Jaccard: 0.3075, ROC-AUC: 0.9262, PR-AUC: 0.5144
+Run_Time: 470.265
+--------------------------------------
+Epoch 16
+Train Loss: 0.0679
+Validation Loss: drug_rec: 0.3332, diag_pred: 0.3754
+=== Task: drug_rec ===
+F1: 0.6756, Jaccard: 0.5101, ROC-AUC: 0.9302, PR-AUC: 0.7718
+=== Task: diag_pred ===
+F1: 0.4752, Jaccard: 0.3116, ROC-AUC: 0.9265, PR-AUC: 0.5160
+Run_Time: 470.315
+--------------------------------------
+Epoch 17
+Train Loss: 0.0677
+Validation Loss: drug_rec: 0.3386, diag_pred: 0.3727
+=== Task: drug_rec ===
+F1: 0.6748, Jaccard: 0.5092, ROC-AUC: 0.9303, PR-AUC: 0.7712
+=== Task: diag_pred ===
+F1: 0.4755, Jaccard: 0.3119, ROC-AUC: 0.9268, PR-AUC: 0.5160
+Run_Time: 472.940
+--------------------------------------
+Epoch 18
+Train Loss: 0.0674
+Validation Loss: drug_rec: 0.3345, diag_pred: 0.3751
+=== Task: drug_rec ===
+F1: 0.6761, Jaccard: 0.5106, ROC-AUC: 0.9289, PR-AUC: 0.7674
+=== Task: diag_pred ===
+F1: 0.4731, Jaccard: 0.3099, ROC-AUC: 0.9267, PR-AUC: 0.5165
+Run_Time: 472.531
+--------------------------------------
+Epoch 19
+Train Loss: 0.0672
+Validation Loss: drug_rec: 0.3364, diag_pred: 0.3792
+=== Task: drug_rec ===
+F1: 0.6755, Jaccard: 0.5100, ROC-AUC: 0.9295, PR-AUC: 0.7667
+=== Task: diag_pred ===
+F1: 0.4677, Jaccard: 0.3052, ROC-AUC: 0.9266, PR-AUC: 0.5165
+Run_Time: 474.993
+--------------------------------------
+Epoch 20
+Train Loss: 0.0669
+Validation Loss: drug_rec: 0.3376, diag_pred: 0.3731
+=== Task: drug_rec ===
+F1: 0.6735, Jaccard: 0.5077, ROC-AUC: 0.9290, PR-AUC: 0.7651
+=== Task: diag_pred ===
+F1: 0.4743, Jaccard: 0.3108, ROC-AUC: 0.9269, PR-AUC: 0.5178
+Run_Time: 474.919
+20 epoch Model saved !!!
+--------------------------------------
+Epoch 21
+Train Loss: 0.0668
+Validation Loss: drug_rec: 0.3398, diag_pred: 0.3807
+=== Task: drug_rec ===
+F1: 0.6729, Jaccard: 0.5070, ROC-AUC: 0.9287, PR-AUC: 0.7646
+=== Task: diag_pred ===
+F1: 0.4719, Jaccard: 0.3088, ROC-AUC: 0.9268, PR-AUC: 0.5170
+Run_Time: 471.663
+--------------------------------------
+Epoch 22
+Train Loss: 0.0666
+Validation Loss: drug_rec: 0.3360, diag_pred: 0.3768
+=== Task: drug_rec ===
+F1: 0.6749, Jaccard: 0.5093, ROC-AUC: 0.9280, PR-AUC: 0.7607
+=== Task: diag_pred ===
+F1: 0.4728, Jaccard: 0.3096, ROC-AUC: 0.9267, PR-AUC: 0.5176
+Run_Time: 474.633
+--------------------------------------
+Epoch 23
+Train Loss: 0.0664
+Validation Loss: drug_rec: 0.3406, diag_pred: 0.3766
+=== Task: drug_rec ===
+F1: 0.6714, Jaccard: 0.5054, ROC-AUC: 0.9280, PR-AUC: 0.7621
+=== Task: diag_pred ===
+F1: 0.4735, Jaccard: 0.3102, ROC-AUC: 0.9271, PR-AUC: 0.5193
+Run_Time: 471.432
+--------------------------------------
+Epoch 24
+Train Loss: 0.0663
+Validation Loss: drug_rec: 0.3388, diag_pred: 0.3716
+=== Task: drug_rec ===
+F1: 0.6733, Jaccard: 0.5075, ROC-AUC: 0.9280, PR-AUC: 0.7623
+=== Task: diag_pred ===
+F1: 0.4793, Jaccard: 0.3152, ROC-AUC: 0.9270, PR-AUC: 0.5198
+Run_Time: 466.540
+--------------------------------------
+Epoch 25
+Train Loss: 0.0660
+Validation Loss: drug_rec: 0.3372, diag_pred: 0.3805
+=== Task: drug_rec ===
+F1: 0.6746, Jaccard: 0.5090, ROC-AUC: 0.9282, PR-AUC: 0.7612
+=== Task: diag_pred ===
+F1: 0.4694, Jaccard: 0.3067, ROC-AUC: 0.9272, PR-AUC: 0.5193
+Run_Time: 463.877
+--------------------------------------
+Epoch 26
+Train Loss: 0.0658
+Validation Loss: drug_rec: 0.3335, diag_pred: 0.3773
+=== Task: drug_rec ===
+F1: 0.6740, Jaccard: 0.5083, ROC-AUC: 0.9277, PR-AUC: 0.7636
+=== Task: diag_pred ===
+F1: 0.4790, Jaccard: 0.3149, ROC-AUC: 0.9272, PR-AUC: 0.5199
+Run_Time: 466.992
+--------------------------------------
+Epoch 27
+Train Loss: 0.0657
+Validation Loss: drug_rec: 0.3320, diag_pred: 0.3768
+=== Task: drug_rec ===
+F1: 0.6749, Jaccard: 0.5094, ROC-AUC: 0.9282, PR-AUC: 0.7621
+=== Task: diag_pred ===
+F1: 0.4714, Jaccard: 0.3084, ROC-AUC: 0.9272, PR-AUC: 0.5197
+Run_Time: 467.560
+--------------------------------------
+Epoch 28
+Train Loss: 0.0655
+Validation Loss: drug_rec: 0.3378, diag_pred: 0.3721
+=== Task: drug_rec ===
+F1: 0.6736, Jaccard: 0.5079, ROC-AUC: 0.9270, PR-AUC: 0.7597
+=== Task: diag_pred ===
+F1: 0.4753, Jaccard: 0.3117, ROC-AUC: 0.9272, PR-AUC: 0.5198
+Run_Time: 466.120
+--------------------------------------
+Epoch 29
+Train Loss: 0.0653
+Validation Loss: drug_rec: 0.3397, diag_pred: 0.3700
+=== Task: drug_rec ===
+F1: 0.6753, Jaccard: 0.5098, ROC-AUC: 0.9274, PR-AUC: 0.7609
+=== Task: diag_pred ===
+F1: 0.4767, Jaccard: 0.3130, ROC-AUC: 0.9271, PR-AUC: 0.5199
+Run_Time: 447.255
+--------------------------------------
+Epoch 30
+Train Loss: 0.0651
+Validation Loss: drug_rec: 0.3390, diag_pred: 0.3777
+=== Task: drug_rec ===
+F1: 0.6757, Jaccard: 0.5102, ROC-AUC: 0.9274, PR-AUC: 0.7562
+=== Task: diag_pred ===
+F1: 0.4727, Jaccard: 0.3095, ROC-AUC: 0.9272, PR-AUC: 0.5192
+Run_Time: 423.351
+--------------------------------------
+Epoch 31
+Train Loss: 0.0651
+Validation Loss: drug_rec: 0.3381, diag_pred: 0.3718
+=== Task: drug_rec ===
+F1: 0.6735, Jaccard: 0.5078, ROC-AUC: 0.9264, PR-AUC: 0.7565
+=== Task: diag_pred ===
+F1: 0.4772, Jaccard: 0.3134, ROC-AUC: 0.9271, PR-AUC: 0.5193
+Run_Time: 455.232
+--------------------------------------
+Epoch 32
+Train Loss: 0.0647
+Validation Loss: drug_rec: 0.3367, diag_pred: 0.3734
+=== Task: drug_rec ===
+F1: 0.6742, Jaccard: 0.5085, ROC-AUC: 0.9278, PR-AUC: 0.7599
+=== Task: diag_pred ===
+F1: 0.4758, Jaccard: 0.3122, ROC-AUC: 0.9270, PR-AUC: 0.5194
+Run_Time: 471.636
+--------------------------------------
+Epoch 33
+Train Loss: 0.0646
+Validation Loss: drug_rec: 0.3393, diag_pred: 0.3708
+=== Task: drug_rec ===
+F1: 0.6740, Jaccard: 0.5083, ROC-AUC: 0.9276, PR-AUC: 0.7603
+=== Task: diag_pred ===
+F1: 0.4766, Jaccard: 0.3129, ROC-AUC: 0.9273, PR-AUC: 0.5198
+Run_Time: 472.730
+--------------------------------------
+Epoch 34
+Train Loss: 0.0645
+Validation Loss: drug_rec: 0.3433, diag_pred: 0.3733
+=== Task: drug_rec ===
+F1: 0.6740, Jaccard: 0.5083, ROC-AUC: 0.9278, PR-AUC: 0.7569
+=== Task: diag_pred ===
+F1: 0.4754, Jaccard: 0.3118, ROC-AUC: 0.9271, PR-AUC: 0.5198
+Run_Time: 469.969
+--------------------------------------
+Epoch 35
+Train Loss: 0.0644
+Validation Loss: drug_rec: 0.3425, diag_pred: 0.3668
+=== Task: drug_rec ===
+F1: 0.6726, Jaccard: 0.5067, ROC-AUC: 0.9271, PR-AUC: 0.7579
+=== Task: diag_pred ===
+F1: 0.4781, Jaccard: 0.3141, ROC-AUC: 0.9270, PR-AUC: 0.5198
+Run_Time: 469.764
+--------------------------------------
+Epoch 36
+Train Loss: 0.0627
+Validation Loss: drug_rec: 0.3407, diag_pred: 0.3663
+=== Task: drug_rec ===
+F1: 0.6751, Jaccard: 0.5096, ROC-AUC: 0.9262, PR-AUC: 0.7506
+=== Task: diag_pred ===
+F1: 0.4792, Jaccard: 0.3151, ROC-AUC: 0.9279, PR-AUC: 0.5241
+Run_Time: 471.430
+--------------------------------------
+Epoch 37
+Train Loss: 0.0622
+Validation Loss: drug_rec: 0.3440, diag_pred: 0.3658
+=== Task: drug_rec ===
+F1: 0.6729, Jaccard: 0.5071, ROC-AUC: 0.9252, PR-AUC: 0.7479
+=== Task: diag_pred ===
+F1: 0.4795, Jaccard: 0.3154, ROC-AUC: 0.9279, PR-AUC: 0.5246
+Run_Time: 474.157
+--------------------------------------
+Epoch 38
+Train Loss: 0.0617
+Validation Loss: drug_rec: 0.3452, diag_pred: 0.3641
+=== Task: drug_rec ===
+F1: 0.6725, Jaccard: 0.5066, ROC-AUC: 0.9252, PR-AUC: 0.7441
+=== Task: diag_pred ===
+F1: 0.4806, Jaccard: 0.3164, ROC-AUC: 0.9278, PR-AUC: 0.5241
+Run_Time: 467.561
+--------------------------------------
+Epoch 39
+Train Loss: 0.0614
+Validation Loss: drug_rec: 0.3457, diag_pred: 0.3644
+=== Task: drug_rec ===
+F1: 0.6730, Jaccard: 0.5072, ROC-AUC: 0.9250, PR-AUC: 0.7450
+=== Task: diag_pred ===
+F1: 0.4807, Jaccard: 0.3164, ROC-AUC: 0.9278, PR-AUC: 0.5245
+Run_Time: 469.476
+--------------------------------------
+Epoch 40
+Train Loss: 0.0611
+Validation Loss: drug_rec: 0.3445, diag_pred: 0.3644
+=== Task: drug_rec ===
+F1: 0.6733, Jaccard: 0.5076, ROC-AUC: 0.9249, PR-AUC: 0.7448
+=== Task: diag_pred ===
+F1: 0.4800, Jaccard: 0.3158, ROC-AUC: 0.9278, PR-AUC: 0.5243
+Run_Time: 475.098
+40 epoch Model saved !!!
+--------------------------------------
+Epoch 41
+Train Loss: 0.0610
+Validation Loss: drug_rec: 0.3447, diag_pred: 0.3618
+=== Task: drug_rec ===
+F1: 0.6733, Jaccard: 0.5074, ROC-AUC: 0.9249, PR-AUC: 0.7452
+=== Task: diag_pred ===
+F1: 0.4809, Jaccard: 0.3166, ROC-AUC: 0.9278, PR-AUC: 0.5241
+Run_Time: 469.927
+--------------------------------------
+Epoch 42
+Train Loss: 0.0607
+Validation Loss: drug_rec: 0.3410, diag_pred: 0.3619
+=== Task: drug_rec ===
+F1: 0.6735, Jaccard: 0.5078, ROC-AUC: 0.9242, PR-AUC: 0.7460
+=== Task: diag_pred ===
+F1: 0.4801, Jaccard: 0.3159, ROC-AUC: 0.9277, PR-AUC: 0.5237
+Run_Time: 473.429
+--------------------------------------
+Epoch 43
+Train Loss: 0.0606
+Validation Loss: drug_rec: 0.3421, diag_pred: 0.3625
+=== Task: drug_rec ===
+F1: 0.6733, Jaccard: 0.5075, ROC-AUC: 0.9246, PR-AUC: 0.7467
+=== Task: diag_pred ===
+F1: 0.4802, Jaccard: 0.3159, ROC-AUC: 0.9277, PR-AUC: 0.5237
+Run_Time: 470.655
+--------------------------------------
+Epoch 44
+Train Loss: 0.0604
+Validation Loss: drug_rec: 0.3439, diag_pred: 0.3622
+=== Task: drug_rec ===
+F1: 0.6738, Jaccard: 0.5080, ROC-AUC: 0.9242, PR-AUC: 0.7442
+=== Task: diag_pred ===
+F1: 0.4814, Jaccard: 0.3170, ROC-AUC: 0.9277, PR-AUC: 0.5240
+Run_Time: 472.201
+--------------------------------------
+Epoch 45
+Train Loss: 0.0601
+Validation Loss: drug_rec: 0.3486, diag_pred: 0.3623
+=== Task: drug_rec ===
+F1: 0.6726, Jaccard: 0.5067, ROC-AUC: 0.9235, PR-AUC: 0.7392
+=== Task: diag_pred ===
+F1: 0.4803, Jaccard: 0.3161, ROC-AUC: 0.9276, PR-AUC: 0.5238
+Run_Time: 472.256
+--------------------------------------
+Epoch 46
+Train Loss: 0.0600
+Validation Loss: drug_rec: 0.3465, diag_pred: 0.3620
+=== Task: drug_rec ===
+F1: 0.6709, Jaccard: 0.5047, ROC-AUC: 0.9231, PR-AUC: 0.7398
+=== Task: diag_pred ===
+F1: 0.4803, Jaccard: 0.3160, ROC-AUC: 0.9274, PR-AUC: 0.5235
+Run_Time: 474.183
+--------------------------------------
+Epoch 47
+Train Loss: 0.0599
+Validation Loss: drug_rec: 0.3474, diag_pred: 0.3608
+=== Task: drug_rec ===
+F1: 0.6727, Jaccard: 0.5069, ROC-AUC: 0.9233, PR-AUC: 0.7400
+=== Task: diag_pred ===
+F1: 0.4811, Jaccard: 0.3167, ROC-AUC: 0.9274, PR-AUC: 0.5233
+Run_Time: 437.998
+--------------------------------------
+Epoch 48
+Train Loss: 0.0599
+Validation Loss: drug_rec: 0.3489, diag_pred: 0.3596
+=== Task: drug_rec ===
+F1: 0.6734, Jaccard: 0.5076, ROC-AUC: 0.9240, PR-AUC: 0.7404
+=== Task: diag_pred ===
+F1: 0.4816, Jaccard: 0.3172, ROC-AUC: 0.9275, PR-AUC: 0.5237
+Run_Time: 419.394
+--------------------------------------
+Epoch 49
+Train Loss: 0.0596
+Validation Loss: drug_rec: 0.3465, diag_pred: 0.3589
+=== Task: drug_rec ===
+F1: 0.6734, Jaccard: 0.5076, ROC-AUC: 0.9239, PR-AUC: 0.7413
+=== Task: diag_pred ===
+F1: 0.4809, Jaccard: 0.3165, ROC-AUC: 0.9275, PR-AUC: 0.5235
+Run_Time: 341.070
+--------------------------------------
+Epoch 50
+Train Loss: 0.0593
+Validation Loss: drug_rec: 0.3476, diag_pred: 0.3577
+=== Task: drug_rec ===
+F1: 0.6714, Jaccard: 0.5053, ROC-AUC: 0.9230, PR-AUC: 0.7392
+=== Task: diag_pred ===
+F1: 0.4824, Jaccard: 0.3179, ROC-AUC: 0.9273, PR-AUC: 0.5236
+Run_Time: 340.821
+--------------------------------------

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python rq4_boxplot.py)",
+      "Bash(start \"\" rq4_boxplot.pdf)"
+    ]
+  }
+}

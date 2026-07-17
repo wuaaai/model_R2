@@ -1,0 +1,13 @@
+Device: NVIDIA GeForce GTX 1650 Ti
+Model                  Params(M) File(MB)   Time(ms)  Thruput/s   GPU(MiB)
+-------------------------------------------------------------------------------------
+Multi_DT (w/o MoE)         1.49      5.7       7.42     2156.9        8.1
+Multi_DT (MoE)             2.21      8.5      32.64      490.1        0.0
+TimeSpace                  5.82     22.3     610.58       26.2        0.0
+PersonalMed             2839.53  10832.0        ERR        ERR        ERR
+
+--- Time Complexity ---
+Multi_DT (w/o MoE): O(V*E*D + V*D^2) -- GRU + Feature Attention, no monitor, no MoE
+Multi_DT (MoE): O(V*E*D + V*D^2 + K*D*H) -- + 19 domain experts + 2 task experts, no monitor/GNN
+PersonalMed: O(V*M*D^2 + N*D^2*|E_type|) -- HeteroGNN + dual GRU per feature, RelationEmbedding = 2.8B params
+TimeSpace: O(V*M*S*(E^2*D + E*D^2) + V*D^2) -- 4-layer Transformer self-attn + GE weights, bottleneck at O(E^2*D)

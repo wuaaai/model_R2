@@ -1,0 +1,21 @@
+model,batch_size,time_ms,throughput
+Multi_DT (MoE),8,18.51,432.3
+Multi_DT (MoE),16,29.1,549.9
+Multi_DT (MoE),32,53.48,598.4
+Multi_DT (MoE),64,87.18,734.1
+Multi_DT (MoE),128,172.71,741.1
+Multi_DT (w/o MoE),8,5.61,1424.8
+Multi_DT (w/o MoE),16,6.28,2548.4
+Multi_DT (w/o MoE),32,9.8,3264.0
+Multi_DT (w/o MoE),64,15.37,4163.5
+Multi_DT (w/o MoE),128,21.51,5949.7
+PersonalMed,8,could not determine the shape ,N/A
+PersonalMed,16,could not determine the shape ,N/A
+PersonalMed,32,could not determine the shape ,N/A
+PersonalMed,64,OOM,OOM
+PersonalMed,128,OOM,OOM
+TimeSpace,8,95.9,83.4
+TimeSpace,16,198.1,80.8
+TimeSpace,32,275.19,116.3
+TimeSpace,64,558.4,114.6
+TimeSpace,128,1125.39,113.7

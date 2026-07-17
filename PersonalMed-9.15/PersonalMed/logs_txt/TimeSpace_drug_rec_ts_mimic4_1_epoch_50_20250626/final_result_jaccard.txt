@@ -1,0 +1,23 @@
+model_path:./logs/TimeSpace_drug_rec_ts_mimic4_1_epoch_50_20250626/best_model_jaccard.ckpt
+F1:	0.6049 $\pm$ 0.0012 & 
+Jaccard:	0.4335 $\pm$ 0.0012 & 
+ROC-AUC:	0.9265 $\pm$ 0.0004 & 
+PR-AUC:	0.7834 $\pm$ 0.0009 & 
+code-10:	0.2478 $\pm$ 0.0008 & 
+code-20:	0.4344 $\pm$ 0.0012 & 
+code-30:	0.5693 $\pm$ 0.0013 & 
+code-40:	0.6686 $\pm$ 0.0012 & 
+code-50:	0.7504 $\pm$ 0.0010 & 
+code-60:	0.8225 $\pm$ 0.0008 & 
+code-70:	0.8855 $\pm$ 0.0005 & 
+code-80:	0.9319 $\pm$ 0.0003 & 
+visit-10:	0.9043 $\pm$ 0.0008 & 
+visit-20:	0.8355 $\pm$ 0.0008 & 
+visit-30:	0.8216 $\pm$ 0.0005 & 
+visit-40:	0.8438 $\pm$ 0.0004 & 
+visit-50:	0.8712 $\pm$ 0.0004 & 
+visit-60:	0.8893 $\pm$ 0.0004 & 
+visit-70:	0.9090 $\pm$ 0.0003 & 
+visit-80:	0.9375 $\pm$ 0.0002 & 
+sensitivity:	0.5085 $\pm$ 0.0013 & 
+specificity:	0.9830 $\pm$ 0.0001 & 

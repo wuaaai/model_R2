@@ -1,0 +1,5 @@
+model,gpu_alloc_mib,gpu_peak_mib
+Multi_DT (MoE),16.6,25.9
+Multi_DT (w/o MoE),13.8,23.1
+PersonalMed,0,0
+TimeSpace,86.9,178.1

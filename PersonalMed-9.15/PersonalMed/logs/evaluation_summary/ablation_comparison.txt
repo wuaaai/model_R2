@@ -1,0 +1,24 @@
+消融实验对比报告
+================================================================================
+
+## MoE消融 (mimic3)
+Experiment                                                        DDI   F1(drug) Jaccard(drug)   F1(diag) Jaccard(diag)
+----------------------------------------------------------------------------------------------------------------
+Multi_DT_multi_task_mimic3_16 _2025-11-10_00-41-05_batch_s     0.0575     0.6654       0.4986     0.4419       0.2836
+Multi_DT_multi_task_mimic3_16 _not monitor_MOE消融_11.11_epo     0.0556     0.6634       0.4963     0.4455       0.2866
+
+## 专家选择器消融 (mimic3)
+Experiment                                                        DDI   F1(drug) Jaccard(drug)   F1(diag) Jaccard(diag)
+----------------------------------------------------------------------------------------------------------------
+Multi_DT_multi_task_mimic3_16 _2025-11-10_00-41-05_batch_s     0.0575     0.6654       0.4986     0.4419       0.2836
+Multi_DT_multi_task_mimic3_16 _not monitor_专家选择器消融_11.11_e     0.0540     0.6671       0.5005     0.4406       0.2826
+
+## 正交损失权重 (mimic3)
+Experiment                                                        DDI   F1(drug) Jaccard(drug)   F1(diag) Jaccard(diag)
+----------------------------------------------------------------------------------------------------------------
+Multi_DT_multi_task_mimic3_16 _not monitor_正交损失0_epoch_50_     0.0575     0.6654       0.4986     0.4419       0.2836
+Multi_DT_multi_task_mimic3_16 _not monitor_正交损失0.001_epoch     0.0575     0.6654       0.4986     0.4419       0.2836
+Multi_DT_multi_task_mimic3_16 _not monitor_正交损失0.1_epoch_5     0.0575     0.6654       0.4986     0.4419       0.2836
+Multi_DT_multi_task_mimic3_16 _not monitor_正交损失1.0_epoch_5     0.0575     0.6654       0.4986     0.4419       0.2836
+Multi_DT_multi_task_mimic3_16 _2025-11-10_00-41-05_batch_s     0.0575     0.6654       0.4986     0.4419       0.2836
+

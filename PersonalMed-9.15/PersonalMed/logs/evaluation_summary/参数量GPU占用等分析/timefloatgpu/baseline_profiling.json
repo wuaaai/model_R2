@@ -1,0 +1,150 @@
+{
+  "mimic3": {
+    "Multi_DT (ours)": {
+      "params": 2316152,
+      "params_M": 2.32,
+      "gpu_mem_MB": 26.8,
+      "inf_speed_sps": 1178.3,
+      "ckpt_MB": 8.9,
+      "task": "drug_rec+diag_pred"
+    },
+    "Multi_DT (single drug)": {
+      "params": 1465411,
+      "params_M": 1.47,
+      "gpu_mem_MB": 32.4,
+      "inf_speed_sps": 1160.0,
+      "ckpt_MB": 2.4,
+      "task": "drug_rec"
+    },
+    "Multi_DT (single diag)": {
+      "params": 1676085,
+      "params_M": 1.68,
+      "gpu_mem_MB": 29.9,
+      "inf_speed_sps": 1149.2,
+      "ckpt_MB": 2.4,
+      "task": "diag_pred"
+    },
+    "MEGACare": {
+      "params": 771779,
+      "params_M": 0.77,
+      "gpu_mem_MB": 28.8,
+      "inf_speed_sps": 3135.1,
+      "ckpt_MB": 3.5,
+      "task": "drug_rec"
+    },
+    "I2MOE": {
+      "params": 1388618,
+      "params_M": 1.39,
+      "gpu_mem_MB": 26.7,
+      "inf_speed_sps": 3610.7,
+      "ckpt_MB": 5.3,
+      "task": "drug_rec"
+    },
+    "CHET": {
+      "params": 631504,
+      "params_M": 0.63,
+      "gpu_mem_MB": 46.4,
+      "inf_speed_sps": 1572.2,
+      "ckpt_MB": 2.7,
+      "task": "diag_pred"
+    },
+    "CGL": {
+      "params": 686672,
+      "params_M": 0.69,
+      "gpu_mem_MB": 24.5,
+      "inf_speed_sps": 2350.7,
+      "ckpt_MB": null,
+      "task": "diag_pred"
+    },
+    "Transformer": {
+      "params": 1346243,
+      "params_M": 1.35,
+      "gpu_mem_MB": 18.1,
+      "inf_speed_sps": 2455.2,
+      "ckpt_MB": null,
+      "task": "drug_rec"
+    },
+    "GRU": {
+      "params": 531779,
+      "params_M": 0.53,
+      "gpu_mem_MB": 24.7,
+      "inf_speed_sps": 1152.4,
+      "ckpt_MB": null,
+      "task": "drug_rec"
+    }
+  },
+  "mimic4": {
+    "Multi_DT (ours)": {
+      "params": 2494492,
+      "params_M": 2.49,
+      "gpu_mem_MB": 27.5,
+      "inf_speed_sps": 1029.3,
+      "ckpt_MB": null,
+      "task": "drug_rec+diag_pred"
+    },
+    "Multi_DT (single drug)": {
+      "params": 1611376,
+      "params_M": 1.61,
+      "gpu_mem_MB": 33.6,
+      "inf_speed_sps": 1037.9,
+      "ckpt_MB": 2.4,
+      "task": "drug_rec"
+    },
+    "Multi_DT (single diag)": {
+      "params": 1849556,
+      "params_M": 1.85,
+      "gpu_mem_MB": 31.2,
+      "inf_speed_sps": 1030.0,
+      "ckpt_MB": 2.4,
+      "task": "diag_pred"
+    },
+    "MEGACare": {
+      "params": 776136,
+      "params_M": 0.78,
+      "gpu_mem_MB": 29.8,
+      "inf_speed_sps": 2965.8,
+      "ckpt_MB": 3.6,
+      "task": "drug_rec"
+    },
+    "I2MOE": {
+      "params": 1392975,
+      "params_M": 1.39,
+      "gpu_mem_MB": 26.8,
+      "inf_speed_sps": 3321.8,
+      "ckpt_MB": 5.3,
+      "task": "drug_rec"
+    },
+    "CHET": {
+      "params": 636692,
+      "params_M": 0.64,
+      "gpu_mem_MB": 47.5,
+      "inf_speed_sps": 1548.4,
+      "ckpt_MB": 2.7,
+      "task": "diag_pred"
+    },
+    "CGL": {
+      "params": 690708,
+      "params_M": 0.69,
+      "gpu_mem_MB": 24.8,
+      "inf_speed_sps": 2301.7,
+      "ckpt_MB": null,
+      "task": "diag_pred"
+    },
+    "Transformer": {
+      "params": 1351880,
+      "params_M": 1.35,
+      "gpu_mem_MB": 18.4,
+      "inf_speed_sps": 2281.8,
+      "ckpt_MB": null,
+      "task": "drug_rec"
+    },
+    "GRU": {
+      "params": 539336,
+      "params_M": 0.54,
+      "gpu_mem_MB": 24.8,
+      "inf_speed_sps": 1124.9,
+      "ckpt_MB": null,
+      "task": "drug_rec"
+    }
+  }
+}

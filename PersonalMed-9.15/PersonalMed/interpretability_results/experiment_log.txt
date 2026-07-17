@@ -1,0 +1,9 @@
+=== Interpretability Experiment Results ===
+Total Samples: 2751
+Top-1 Hit Rate: 0.5005
+Top-3 Hit Rate: 0.9655
+------------------------------
+Case Study: Expert 3 (Blood)
+Total samples with blood disease: 1325
+Model activated Expert 3: 0
+Consistent activations: 0

@@ -1,0 +1,24 @@
+model_path: ./logs/Multi_DT_multi_task_mimic3_16 _2025-11-04_17-05-24_batch_size32_lr5e-4_dim512_dropout0.6_gamma0.2_step35_datasetmimic3/best_model_jaccard.ckpt
+【Drug Prediction】
+F1:	0.6451 ± 0.0021 & 
+Jaccard:	0.4761 ± 0.0023 & 
+ROC-AUC:	0.9051 ± 0.0008 & 
+PR-AUC:	0.6885 ± 0.0025 & 
+code-10:	0.2564 ± 0.0009 & 
+code-20:	0.4456 ± 0.0014 & 
+code-30:	0.5756 ± 0.0017 & 
+code-40:	0.6658 ± 0.0017 & 
+code-50:	0.7353 ± 0.0016 & 
+code-60:	0.8015 ± 0.0016 & 
+code-70:	0.8592 ± 0.0014 & 
+code-80:	0.9033 ± 0.0012 & 
+visit-10:	0.8748 ± 0.0018 & 
+visit-20:	0.8082 ± 0.0020 & 
+visit-30:	0.7997 ± 0.0013 & 
+visit-40:	0.8233 ± 0.0010 & 
+visit-50:	0.8479 ± 0.0011 & 
+visit-60:	0.8760 ± 0.0010 & 
+visit-70:	0.9056 ± 0.0008 & 
+visit-80:	0.9339 ± 0.0007 & 
+sensitivity:	0.7138 ± 0.0021 & 
+specificity:	0.9158 ± 0.0006 & 

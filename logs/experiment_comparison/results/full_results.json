@@ -1,0 +1,191 @@
+[
+  {
+    "model": "Multi_DT (MoE)",
+    "total_params": 2214673,
+    "params_M": 2.21,
+    "model_size_MB": 8.5,
+    "gpu_alloc_mib": 16.6,
+    "gpu_peak_mib": 25.9,
+    "inference_ms": 28.8,
+    "inference_std_ms": 2.69,
+    "throughput_bs16": 555.6,
+    "bs_scaling": [
+      {
+        "bs": 8,
+        "time_ms": 18.51,
+        "throughput": 432.3
+      },
+      {
+        "bs": 16,
+        "time_ms": 29.1,
+        "throughput": 549.9
+      },
+      {
+        "bs": 32,
+        "time_ms": 53.48,
+        "throughput": 598.4
+      },
+      {
+        "bs": 64,
+        "time_ms": 87.18,
+        "throughput": 734.1
+      },
+      {
+        "bs": 128,
+        "time_ms": 172.71,
+        "throughput": 741.1
+      }
+    ],
+    "param_details": {
+      "feature_attention": 0.01,
+      "seq_attention": 0.01,
+      "embeddings": 0.96,
+      "visit_gru": 0.5,
+      "fc_age": 0.0,
+      "fc_weight": 0.0,
+      "fc_patient": 0.74
+    }
+  },
+  {
+    "model": "Multi_DT (w/o MoE)",
+    "total_params": 1489303,
+    "params_M": 1.49,
+    "model_size_MB": 5.69,
+    "gpu_alloc_mib": 13.8,
+    "gpu_peak_mib": 23.1,
+    "inference_ms": 6.67,
+    "inference_std_ms": 0.93,
+    "throughput_bs16": 2398.4,
+    "bs_scaling": [
+      {
+        "bs": 8,
+        "time_ms": 5.61,
+        "throughput": 1424.8
+      },
+      {
+        "bs": 16,
+        "time_ms": 6.28,
+        "throughput": 2548.4
+      },
+      {
+        "bs": 32,
+        "time_ms": 9.8,
+        "throughput": 3264.0
+      },
+      {
+        "bs": 64,
+        "time_ms": 15.37,
+        "throughput": 4163.5
+      },
+      {
+        "bs": 128,
+        "time_ms": 21.51,
+        "throughput": 5949.7
+      }
+    ],
+    "param_details": {
+      "feature_attention": 0.01,
+      "seq_attention": 0.01,
+      "embeddings": 0.96,
+      "visit_gru": 0.5,
+      "fc_age": 0.0,
+      "fc_weight": 0.0,
+      "fc_patient": 0.02
+    }
+  },
+  {
+    "model": "PersonalMed",
+    "total_params": 2839528086,
+    "params_M": 2839.53,
+    "model_size_MB": 10832.05,
+    "gpu_alloc_mib": 0,
+    "gpu_peak_mib": 0,
+    "inference_ms": "N/A",
+    "inference_std_ms": "N/A",
+    "throughput_bs16": "N/A",
+    "bs_scaling": [
+      {
+        "bs": 8,
+        "time_ms": "could not determine the shape ",
+        "throughput": "N/A"
+      },
+      {
+        "bs": 16,
+        "time_ms": "could not determine the shape ",
+        "throughput": "N/A"
+      },
+      {
+        "bs": 32,
+        "time_ms": "could not determine the shape ",
+        "throughput": "N/A"
+      },
+      {
+        "bs": 64,
+        "time_ms": "OOM",
+        "throughput": "OOM"
+      },
+      {
+        "bs": 128,
+        "time_ms": "OOM",
+        "throughput": "OOM"
+      }
+    ],
+    "param_details": {
+      "embeddings": 1.63,
+      "visit_gru": 1.19,
+      "monitor_gru": 0.99,
+      "patient_info_fc": 0.0,
+      "fc_patient": 0.15,
+      "gnn": 2835.57
+    }
+  },
+  {
+    "model": "TimeSpace",
+    "total_params": 5815958,
+    "params_M": 5.82,
+    "model_size_MB": 22.28,
+    "gpu_alloc_mib": 86.9,
+    "gpu_peak_mib": 178.1,
+    "inference_ms": 169.69,
+    "inference_std_ms": 46.18,
+    "throughput_bs16": 94.3,
+    "bs_scaling": [
+      {
+        "bs": 8,
+        "time_ms": 95.9,
+        "throughput": 83.4
+      },
+      {
+        "bs": 16,
+        "time_ms": 198.1,
+        "throughput": 80.8
+      },
+      {
+        "bs": 32,
+        "time_ms": 275.19,
+        "throughput": 116.3
+      },
+      {
+        "bs": 64,
+        "time_ms": 558.4,
+        "throughput": 114.6
+      },
+      {
+        "bs": 128,
+        "time_ms": 1125.39,
+        "throughput": 113.7
+      }
+    ],
+    "param_details": {
+      "SGE_weight": 0.02,
+      "TGE_weight": 0.02,
+      "embeddings": 1.63,
+      "visit_gru": 1.19,
+      "monitor_gru": 0.69,
+      "transformer": 2.12,
+      "fc_age": 0.0,
+      "fc_weight": 0.0,
+      "fc_patient": 0.15
+    }
+  }
+]

@@ -1,0 +1,24 @@
+model_path:
+./logs/Multi_DT_drug_rec_mimic4_16 _not monitor_单任务药物推荐_11.11_epoch_50_/best_model.ckpt
+F1:	0.6757 $\pm$ 0.0021 & 
+Jaccard:	0.5102 $\pm$ 0.0024 & 
+ROC-AUC:	0.9292 $\pm$ 0.0007 & 
+PR-AUC:	0.7657 $\pm$ 0.0022 & 
+code-10:	0.2525 $\pm$ 0.0010 & 
+code-20:	0.4432 $\pm$ 0.0015 & 
+code-30:	0.5769 $\pm$ 0.0015 & 
+code-40:	0.6741 $\pm$ 0.0013 & 
+code-50:	0.7520 $\pm$ 0.0011 & 
+code-60:	0.8213 $\pm$ 0.0011 & 
+code-70:	0.8862 $\pm$ 0.0009 & 
+code-80:	0.9349 $\pm$ 0.0008 & 
+visit-10:	0.8922 $\pm$ 0.0012 & 
+visit-20:	0.8274 $\pm$ 0.0016 & 
+visit-30:	0.8136 $\pm$ 0.0016 & 
+visit-40:	0.8372 $\pm$ 0.0013 & 
+visit-50:	0.8637 $\pm$ 0.0012 & 
+visit-60:	0.8823 $\pm$ 0.0013 & 
+visit-70:	0.9091 $\pm$ 0.0009 & 
+visit-80:	0.9423 $\pm$ 0.0007 & 
+sensitivity:	0.7779 $\pm$ 0.0012 & 
+specificity:	0.8934 $\pm$ 0.0008 & 
